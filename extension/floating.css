@@ -1,0 +1,162 @@
+/* Zyrix – Floating CSS v6.0 */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+#ql-floating {
+  position: fixed;
+  width: 400px;
+  z-index: 999999999;
+  font-family: 'Inter', sans-serif;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #08080c;
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+#ql-header {
+  cursor: move;
+  padding: 14px 18px;
+  background: #0e0e14;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ql-title {
+  font-weight: 700;
+  color: #f0f0f4;
+}
+
+.ql-icon-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #88889a;
+}
+
+.ql-icon-btn:hover {
+  background: #1c1c28;
+  color: #f0f0f4;
+}
+
+.ql-profile-card {
+  background: #14141c;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.ql-status-badge {
+  font-size: 9px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: rgba(34, 197, 94, 0.08);
+  color: #22c55e;
+}
+
+#ql-msg {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: #14141c;
+  color: #f0f0f4;
+  font-size: 13px;
+  outline: none;
+  resize: vertical;
+}
+
+.ql-action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.ql-send-btn {
+  padding: 8px 22px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ql-shortcuts-title {
+  display: block;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #555566;
+  margin: 14px 0 8px;
+}
+
+.ql-shortcuts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.ql-chip {
+  padding: 8px 4px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: #14141c;
+  color: #88889a;
+  font-size: 11px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.ql-chip:hover {
+  background: rgba(59, 130, 246, 0.06);
+  border-color: rgba(255,255,255,0.12);
+  color: #60a5fa;
+}
+
+.ql-watermark-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 16px;
+  margin-top: 8px;
+  border: 1px solid rgba(248,113,113,0.2);
+  border-radius: 8px;
+  background: rgba(248,113,113,0.08);
+  color: #f87171;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ql-shield-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 16px;
+  margin-top: 6px;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 8px;
+  background: rgba(59, 130, 246, 0.06);
+  color: #3b82f6;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
